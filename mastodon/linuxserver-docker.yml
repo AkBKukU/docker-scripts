@@ -1,7 +1,7 @@
 version: "2.1"
 services:
   mastodon:
-    image: lscr.io/linuxserver/mastodon:latest
+    image: lscr.io/linuxserver/mastodon:${IMAGE_VERSION}
     environment:
       - PUID=${PUID}
       - PGID=${PGID}
